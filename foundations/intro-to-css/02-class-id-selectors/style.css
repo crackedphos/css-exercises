@@ -1,1 +1,19 @@
 /* Add CSS Styling */
+.odd{
+    background-color: pink;
+    font-family: Verdana, DejaVu Sans, sans-serif;
+}
+
+#even-one{
+   color: blue;
+    font-size: 36px;
+}
+
+.font-size-three-and-four{
+    font-size: 24px;
+}
+
+#even-two{
+    background: lightgreen;
+    font-weight: bold;
+}
